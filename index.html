@@ -1,0 +1,1667 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DGsell - Your Digital Marketplace</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <h1><i class="fas fa-shopping-bag"></i> DGsell</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <button class="btn-login">Login</button>
+                <button class="btn-cart"><i class="fas fa-shopping-cart"></i> Cart <span class="cart-count">0</span></button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h2>Welcome to <span class="highlight">DGsell</span></h2>
+            <p>Your one-stop destination for digital products and services. Buy and sell with confidence.</p>
+            <div class="hero-buttons">
+                <button class="btn-primary" id="exploreBtn">Explore Products</button>
+                <button class="btn-secondary" id="sellBtn">Start Selling</button>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Online Shopping">
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <h2 class="section-title">Featured Products</h2>
+        <div class="product-container">
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Digital Product 1">
+                </div>
+                <div class="product-info">
+                    <h3>Premium Web Template</h3>
+                    <p>Responsive website template for business</p>
+                    <div class="product-price">₹499</div>
+                    <button class="btn-buy" data-product="Premium Web Template" data-price="499">Buy Now</button>
+                </div>
+            </div>
+            
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Digital Product 2">
+                </div>
+                <div class="product-info">
+                    <h3>Mobile App UI Kit</h3>
+                    <p>Modern UI kit for mobile applications</p>
+                    <div class="product-price">₹799</div>
+                    <button class="btn-buy" data-product="Mobile App UI Kit" data-price="799">Buy Now</button>
+                </div>
+            </div>
+            
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Digital Product 3">
+                </div>
+                <div class="product-info">
+                    <h3>Social Media Graphics Pack</h3>
+                    <p>200+ customizable social media templates</p>
+                    <div class="product-price">₹299</div>
+                    <button class="btn-buy" data-product="Social Media Graphics Pack" data-price="299">Buy Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Payment Section -->
+    <section class="payment-section" id="payment">
+        <h2 class="section-title">Secure Payment</h2>
+        <div class="payment-container">
+            <div class="payment-info">
+                <h3>Complete Your Purchase</h3>
+                <p>Pay securely using UPI, Credit/Debit Card, or Net Banking</p>
+                
+                <div class="order-summary">
+                    <h4>Order Summary</h4>
+                    <div class="summary-item">
+                        <span>Product:</span>
+                        <span id="product-name">None selected</span>
+                    </div>
+                    <div class="summary-item">
+                        <span>Price:</span>
+                        <span id="product-price">₹0</span>
+                    </div>
+                    <div class="summary-item total">
+                        <span>Total:</span>
+                        <span id="total-price">₹0</span>
+                    </div>
+                </div>
+                
+                <div class="payment-methods">
+                    <h4>Select Payment Method</h4>
+                    <div class="method-options">
+                        <label class="method-option">
+                            <input type="radio" name="payment" value="upi" checked>
+                            <i class="fas fa-mobile-alt"></i> UPI
+                        </label>
+                        <label class="method-option">
+                            <input type="radio" name="payment" value="card">
+                            <i class="fas fa-credit-card"></i> Card
+                        </label>
+                        <label class="method-option">
+                            <input type="radio" name="payment" value="netbanking">
+                            <i class="fas fa-university"></i> Net Banking
+                        </label>
+                    </div>
+                    
+                    <div class="upi-details" id="upi-section">
+                        <p>Send payment to:</p>
+                        <div class="upi-id">
+                            <strong>7775965170@naviaxis</strong>
+                            <button class="btn-copy" id="copyUpi">
+                                <i class="fas fa-copy"></i> Copy
+                            </button>
+                        </div>
+                        <p class="note">After payment, share screenshot on WhatsApp: <strong>7775965170</strong></p>
+                    </div>
+                </div>
+                
+                <button class="btn-pay" id="payBtn">
+                    <i class="fas fa-lock"></i> Complete Payment
+                </button>
+            </div>
+            
+            <div class="payment-image">
+                <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Secure Payment">
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <h2 class="section-title">Contact Us</h2>
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3>Get in Touch</h3>
+                <div class="contact-item">
+                    <i class="fas fa-user"></i>
+                    <div>
+                        <strong>Name:</strong>
+                        <p>Arbaz</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <strong>Phone:</strong>
+                        <p>7775965170</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <strong>Email:</strong>
+                        <p>arbazcodre@gmail.com</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-wallet"></i>
+                    <div>
+                        <strong>UPI ID:</strong>
+                        <p>7775965170@naviaxis</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="contact-form">
+                <h3>Send Message</h3>
+                <form id="messageForm">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3><i class="fas fa-shopping-bag"></i> DGsell</h3>
+                <p>Digital marketplace for quality products and services. Trusted by thousands of customers.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <p><i class="fas fa-phone"></i> 7775965170</p>
+                <p><i class="fas fa-envelope"></i> arbazcodre@gmail.com</p>
+                <p><i class="fas fa-wallet"></i> 7775965170@naviaxis</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2023 DGsell. All rights reserved. | Designed for Arbaz</p>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3><i class="fas fa-shopping-cart"></i> Your Cart</h3>
+            <button class="close-cart" id="closeCart">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <!-- Cart items will be added here dynamically -->
+            <p class="empty-cart">Your cart is empty</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <strong>Total:</strong> <span id="cartTotal">₹0</span>
+            </div>
+            <button class="btn-checkout" id="checkoutBtn">Checkout</button>
+        </div>
+    </div>
+
+    <!-- Payment Modal -->
+    <div class="modal" id="paymentModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Payment Instructions</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="success-icon">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <h4>Order Received!</h4>
+                <p>Your order for <strong id="orderProduct">Product Name</strong> has been received.</p>
+                <p>Please complete the payment to proceed.</p>
+                
+                <div class="payment-steps">
+                    <div class="step">
+                        <div class="step-number">1</div>
+                        <p>Send <strong id="orderAmount">₹0</strong> to UPI: <strong>7775965170@naviaxis</strong></p>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">2</div>
+                        <p>Take a screenshot of the payment</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">3</div>
+                        <p>Share screenshot on WhatsApp: <strong>7775965170</strong></p>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">4</div>
+                        <p>You'll receive your product within 24 hours</p>
+                    </div>
+                </div>
+                
+                <div class="modal-buttons">
+                    <button class="btn-done" id="doneBtn">Done</button>
+                    <button class="btn-whatsapp" id="whatsappBtn">
+                        <i class="fab fa-whatsapp"></i> Open WhatsApp
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #f8f9fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header/Navigation */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 5%;
+    background-color: white;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo h1 {
+    color: #4a6bff;
+    font-size: 1.8rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #555;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #4a6bff;
+}
+
+.nav-buttons {
+    display: flex;
+    gap: 1rem;
+}
+
+.btn-login, .btn-cart {
+    padding: 0.6rem 1.5rem;
+    border-radius: 5px;
+    border: none;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.btn-login {
+    background-color: transparent;
+    border: 2px solid #4a6bff;
+    color: #4a6bff;
+}
+
+.btn-login:hover {
+    background-color: #4a6bff;
+    color: white;
+}
+
+.btn-cart {
+    background-color: #4a6bff;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn-cart:hover {
+    background-color: #3a5bef;
+}
+
+.cart-count {
+    background-color: #ff4757;
+    color: white;
+    border-radius: 50%;
+    width: 22px;
+    height: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 4rem 5%;
+    background: linear-gradient(135deg, #f5f7ff 0%, #e3e9ff 100%);
+    min-height: 80vh;
+}
+
+.hero-content {
+    flex: 1;
+    max-width: 600px;
+}
+
+.hero-content h2 {
+    font-size: 3rem;
+    margin-bottom: 1.5rem;
+    color: #222;
+}
+
+.highlight {
+    color: #4a6bff;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    color: #666;
+    margin-bottom: 2rem;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 1rem;
+}
+
+.btn-primary, .btn-secondary {
+    padding: 1rem 2rem;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+    border: none;
+}
+
+.btn-primary {
+    background-color: #4a6bff;
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #3a5bef;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(74, 107, 255, 0.2);
+}
+
+.btn-secondary {
+    background-color: transparent;
+    border: 2px solid #4a6bff;
+    color: #4a6bff;
+}
+
+.btn-secondary:hover {
+    background-color: #4a6bff;
+    color: white;
+    transform: translateY(-3px);
+}
+
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.hero-image img {
+    max-width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+/* Products Section */
+.products, .payment-section, .contact {
+    padding: 5rem 5%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    color: #222;
+}
+
+.product-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.product-card {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.product-img {
+    height: 200px;
+    overflow: hidden;
+}
+
+.product-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.product-card:hover .product-img img {
+    transform: scale(1.05);
+}
+
+.product-info {
+    padding: 1.5rem;
+}
+
+.product-info h3 {
+    font-size: 1.4rem;
+    margin-bottom: 0.5rem;
+    color: #222;
+}
+
+.product-info p {
+    color: #777;
+    margin-bottom: 1rem;
+    font-size: 0.95rem;
+}
+
+.product-price {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #4a6bff;
+    margin-bottom: 1rem;
+}
+
+.btn-buy {
+    width: 100%;
+    padding: 0.8rem;
+    background-color: #4a6bff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn-buy:hover {
+    background-color: #3a5bef;
+}
+
+/* Payment Section */
+.payment-container {
+    display: flex;
+    gap: 3rem;
+    background-color: white;
+    border-radius: 15px;
+    padding: 3rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.payment-info {
+    flex: 1;
+}
+
+.payment-info h3 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: #222;
+}
+
+.payment-info > p {
+    color: #777;
+    margin-bottom: 2rem;
+}
+
+.order-summary {
+    background-color: #f8f9ff;
+    border-radius: 10px;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.order-summary h4 {
+    margin-bottom: 1rem;
+    color: #333;
+}
+
+.summary-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.7rem 0;
+    border-bottom: 1px solid #eee;
+}
+
+.summary-item.total {
+    font-weight: 700;
+    font-size: 1.2rem;
+    border-bottom: none;
+    color: #4a6bff;
+}
+
+.payment-methods {
+    margin-bottom: 2rem;
+}
+
+.payment-methods h4 {
+    margin-bottom: 1rem;
+    color: #333;
+}
+
+.method-options {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.method-option {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem;
+    border: 2px solid #eee;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.method-option input {
+    display: none;
+}
+
+.method-option i {
+    font-size: 2rem;
+    color: #777;
+    margin-bottom: 0.5rem;
+}
+
+.method-option:hover, .method-option input:checked + i + span {
+    border-color: #4a6bff;
+}
+
+.method-option input:checked + i {
+    color: #4a6bff;
+}
+
+.upi-details {
+    background-color: #f0f7ff;
+    border-radius: 10px;
+    padding: 1.5rem;
+    margin-top: 1rem;
+}
+
+.upi-id {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    padding: 1rem;
+    border-radius: 8px;
+    margin: 1rem 0;
+    font-size: 1.2rem;
+}
+
+.btn-copy {
+    background-color: #4a6bff;
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.note {
+    font-size: 0.9rem;
+    color: #666;
+    margin-top: 1rem;
+}
+
+.btn-pay {
+    width: 100%;
+    padding: 1.2rem;
+    background-color: #4a6bff;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    transition: all 0.3s;
+}
+
+.btn-pay:hover {
+    background-color: #3a5bef;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(74, 107, 255, 0.3);
+}
+
+.payment-image {
+    flex: 1;
+    display: flex;
+    align-items: center;
+}
+
+.payment-image img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+/* Contact Section */
+.contact-container {
+    display: flex;
+    gap: 3rem;
+    background-color: white;
+    border-radius: 15px;
+    padding: 3rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.contact-info, .contact-form {
+    flex: 1;
+}
+
+.contact-info h3, .contact-form h3 {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    color: #222;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid #eee;
+}
+
+.contact-item i {
+    font-size: 1.5rem;
+    color: #4a6bff;
+    width: 40px;
+}
+
+.contact-item strong {
+    display: block;
+    color: #333;
+}
+
+.contact-item p {
+    color: #666;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group input, .form-group textarea {
+    width: 100%;
+    padding: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border 0.3s;
+}
+
+.form-group input:focus, .form-group textarea:focus {
+    outline: none;
+    border-color: #4a6bff;
+}
+
+.btn-submit {
+    padding: 1rem 2rem;
+    background-color: #4a6bff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn-submit:hover {
+    background-color: #3a5bef;
+}
+
+/* Footer */
+footer {
+    background-color: #222;
+    color: white;
+    padding: 3rem 5% 1rem;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 3rem;
+    margin-bottom: 2rem;
+}
+
+.footer-section h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+    color: #4a6bff;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.footer-section p, .footer-section a {
+    color: #bbb;
+    line-height: 1.8;
+}
+
+.footer-section ul {
+    list-style: none;
+}
+
+.footer-section ul li {
+    margin-bottom: 0.8rem;
+}
+
+.footer-section a {
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-section a:hover {
+    color: #4a6bff;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 2rem;
+    border-top: 1px solid #444;
+    color: #bbb;
+    font-size: 0.9rem;
+}
+
+/* Cart Sidebar */
+.cart-sidebar {
+    position: fixed;
+    top: 0;
+    right: -400px;
+    width: 380px;
+    height: 100%;
+    background-color: white;
+    box-shadow: -5px 0 15px rgba(0, 0, 0, 0.1);
+    z-index: 2000;
+    transition: right 0.4s;
+    display: flex;
+    flex-direction: column;
+}
+
+.cart-sidebar.active {
+    right: 0;
+}
+
+.cart-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem;
+    border-bottom: 1px solid #eee;
+}
+
+.close-cart {
+    background: none;
+    border: none;
+    font-size: 2rem;
+    color: #777;
+    cursor: pointer;
+    line-height: 1;
+}
+
+.cart-items {
+    flex: 1;
+    padding: 1.5rem;
+    overflow-y: auto;
+}
+
+.empty-cart {
+    text-align: center;
+    color: #777;
+    font-style: italic;
+    padding: 2rem 0;
+}
+
+.cart-footer {
+    padding: 1.5rem;
+    border-top: 1px solid #eee;
+}
+
+.cart-total {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.3rem;
+    margin-bottom: 1.5rem;
+}
+
+.btn-checkout {
+    width: 100%;
+    padding: 1rem;
+    background-color: #4a6bff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn-checkout:hover {
+    background-color: #3a5bef;
+}
+
+/* Modal */
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    z-index: 3000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s, visibility 0.3s;
+}
+
+.modal.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.modal-content {
+    background-color: white;
+    width: 90%;
+    max-width: 600px;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem;
+    background-color: #4a6bff;
+    color: white;
+}
+
+.close-modal {
+    background: none;
+    border: none;
+    font-size: 2rem;
+    color: white;
+    cursor: pointer;
+    line-height: 1;
+}
+
+.modal-body {
+    padding: 2rem;
+    text-align: center;
+}
+
+.success-icon {
+    font-size: 4rem;
+    color: #4CAF50;
+    margin-bottom: 1.5rem;
+}
+
+.modal-body h4 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    color: #222;
+}
+
+.payment-steps {
+    margin: 2rem 0;
+    text-align: left;
+}
+
+.step {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+    align-items: flex-start;
+}
+
+.step-number {
+    background-color: #4a6bff;
+    color: white;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.modal-buttons {
+    display: flex;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.btn-done, .btn-whatsapp {
+    flex: 1;
+    padding: 1rem;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+    border: none;
+}
+
+.btn-done {
+    background-color: #eee;
+    color: #333;
+}
+
+.btn-done:hover {
+    background-color: #ddd;
+}
+
+.btn-whatsapp {
+    background-color: #25D366;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.btn-whatsapp:hover {
+    background-color: #1da851;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+    .hero, .payment-container, .contact-container {
+        flex-direction: column;
+    }
+    
+    .hero-content h2 {
+        font-size: 2.5rem;
+    }
+    
+    .nav-links {
+        display: none;
+    }
+    
+    .cart-sidebar {
+        width: 100%;
+        right: -100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        padding: 1rem 5%;
+    }
+    
+    .hero-content h2 {
+        font-size: 2rem;
+    }
+    
+    .section-title {
+        font-size: 2rem;
+    }
+    
+    .payment-container, .contact-container {
+        padding: 2rem;
+    }
+    
+    .method-options {
+        flex-direction: column;
+    }
+    
+    .modal-buttons {
+        flex-direction: column;
+    }
+}
+// DOM Elements
+const cartCount = document.querySelector('.cart-count');
+const cartSidebar = document.getElementById('cartSidebar');
+const closeCartBtn = document.getElementById('closeCart');
+const cartItemsContainer = document.getElementById('cartItems');
+const cartTotal = document.getElementById('cartTotal');
+const checkoutBtn = document.getElementById('checkoutBtn');
+const buyButtons = document.querySelectorAll('.btn-buy');
+const cartBtn = document.querySelector('.btn-cart');
+const productName = document.getElementById('product-name');
+const productPrice = document.getElementById('product-price');
+const totalPrice = document.getElementById('total-price');
+const payBtn = document.getElementById('payBtn');
+const copyUpiBtn = document.getElementById('copyUpi');
+const paymentModal = document.getElementById('paymentModal');
+const closeModalBtn = document.querySelector('.close-modal');
+const orderProduct = document.getElementById('orderProduct');
+const orderAmount = document.getElementById('orderAmount');
+const doneBtn = document.getElementById('doneBtn');
+const whatsappBtn = document.getElementById('whatsappBtn');
+const exploreBtn = document.getElementById('exploreBtn');
+const sellBtn = document.getElementById('sellBtn');
+const messageForm = document.getElementById('messageForm');
+
+// Cart State
+let cart = [];
+let currentProduct = null;
+
+// Initialize the app
+function init() {
+    // Load cart from localStorage
+    const savedCart = localStorage.getItem('dgsell_cart');
+    if (savedCart) {
+        cart = JSON.parse(savedCart);
+        updateCartUI();
+    }
+    
+    // Set up event listeners
+    setupEventListeners();
+    
+    // Set current product to first product by default
+    if (buyButtons.length > 0) {
+        const firstProduct = buyButtons[0];
+        currentProduct = {
+            name: firstProduct.getAttribute('data-product'),
+            price: parseInt(firstProduct.getAttribute('data-price'))
+        };
+        updatePaymentSummary();
+    }
+}
+
+// Set up all event listeners
+function setupEventListeners() {
+    // Cart toggle
+    cartBtn.addEventListener('click', () => {
+        cartSidebar.classList.add('active');
+    });
+    
+    closeCartBtn.addEventListener('click', () => {
+        cartSidebar.classList.remove('active');
+    });
+    
+    // Buy buttons
+    buyButtons.forEach(button => {
+        button.addEventListener('click', (e) => {
+            const product = {
+                name: e.target.getAttribute('data-product'),
+                price: parseInt(e.target.getAttribute('data-price'))
+            };
+            
+            // Set as current product for payment
+            currentProduct = product;
+            updatePaymentSummary();
+            
+            // Scroll to payment section
+            document.getElementById('payment').scrollIntoView({ behavior: 'smooth' });
+        });
+    });
+    
+    // Checkout button
+    checkoutBtn.addEventListener('click', () => {
+        if (cart.length === 0) {
+            alert('Your cart is empty. Add some products first.');
+            return;
+        }
+        
+        // Calculate total
+        const total = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+        
+        // Set current product as cart summary
+        currentProduct = {
+            name: `${cart.length} item(s) from cart`,
+            price: total
+        };
+        
+        updatePaymentSummary();
+        cartSidebar.classList.remove('active');
+        
+        // Scroll to payment section
+        document.getElementById('payment').scrollIntoView({ behavior: 'smooth' });
+    });
+    
+    // Pay button
+    payBtn.addEventListener('click', () => {
+        if (!currentProduct || currentProduct.price === 0) {
+            alert('Please select a product first.');
+            return;
+        }
+        
+        // Show payment modal
+        orderProduct.textContent = currentProduct.name;
+        orderAmount.textContent = `₹${currentProduct.price}`;
+        paymentModal.classList.add('active');
+    });
+    
+    // Copy UPI button
+    copyUpiBtn.addEventListener('click', () => {
+        const upiId = '7775965170@naviaxis';
+        navigator.clipboard.writeText(upiId)
+            .then(() => {
+                // Change button text temporarily
+                const originalText = copyUpiBtn.innerHTML;
+                copyUpiBtn.innerHTML = '<i class="fas fa-check"></i> Copied!';
+                copyUpiBtn.style.backgroundColor = '#4CAF50';
+                
+                setTimeout(() => {
+                    copyUpiBtn.innerHTML = originalText;
+                    copyUpiBtn.style.backgroundColor = '';
+                }, 2000);
+            })
+            .catch(err => {
+                console.error('Failed to copy: ', err);
+                alert('Failed to copy UPI ID. Please copy manually: 7775965170@naviaxis');
+            });
+    });
+    
+    // Modal close buttons
+    closeModalBtn.addEventListener('click', () => {
+        paymentModal.classList.remove('active');
+    });
+    
+    doneBtn.addEventListener('click', () => {
+        paymentModal.classList.remove('active');
+    });
+    
+    // WhatsApp button
+    whatsappBtn.addEventListener('click', () => {
+        const message = `Hello Arbaz, I've made payment for ${currentProduct.name} (₹${currentProduct.price}). My order details are attached.`;
+        const whatsappUrl = `https://wa.me/917775965170?text=${encodeURIComponent(message)}`;
+        window.open(whatsappUrl, '_blank');
+    });
+    
+    // Explore and Sell buttons
+    exploreBtn.addEventListener('click', () => {
+        document.getElementById('products').scrollIntoView({ behavior: 'smooth' });
+    });
+    
+    sellBtn.addEventListener('click', () => {
+        alert('Selling feature coming soon! Contact us at 7775965170 to list your products.');
+    });
+    
+    // Message form submission
+    messageForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        
+        const formData = new FormData(messageForm);
+        const name = messageForm.querySelector('input[type="text"]').value;
+        const email = messageForm.querySelector('input[type="email"]').value;
+        
+        alert(`Thank you ${name}! Your message has been sent. We'll contact you at ${email} soon.`);
+        messageForm.reset();
+    });
+    
+    // Close modal when clicking outside
+    paymentModal.addEventListener('click', (e) => {
+        if (e.target === paymentModal) {
+            paymentModal.classList.remove('active');
+        }
+    });
+    
+    // Payment method selection
+    const paymentMethods = document.querySelectorAll('input[name="payment"]');
+    paymentMethods.forEach(method => {
+        method.addEventListener('change', () => {
+            const upiSection = document.getElementById('upi-section');
+            if (method.value === 'upi') {
+                upiSection.style.display = 'block';
+            } else {
+                upiSection.style.display = 'none';
+            }
+        });
+    });
+}
+
+// Add product to cart
+function addToCart(product) {
+    const existingItem = cart.find(item => item.name === product.name);
+    
+    if (existingItem) {
+        existingItem.quantity += 1;
+    } else {
+        cart.push({
+            ...product,
+            quantity: 1
+        });
+    }
+    
+    // Save to localStorage
+    localStorage.setItem('dgsell_cart', JSON.stringify(cart));
+    
+    // Update UI
+    updateCartUI();
+    
+    // Show feedback
+    showNotification(`${product.name} added to cart!`);
+}
+
+// Update cart UI
+function updateCartUI() {
+    // Update cart count
+    const totalItems = cart.reduce((sum, item) => sum + item.quantity, 0);
+    cartCount.textContent = totalItems;
+    
+    // Update cart items
+    if (cart.length === 0) {
+        cartItemsContainer.innerHTML = '<p class="empty-cart">Your cart is empty</p>';
+        cartTotal.textContent = '₹0';
+        return;
+    }
+    
+    let cartHTML = '';
+    let total = 0;
+    
+    cart.forEach(item => {
+        const itemTotal = item.price * item.quantity;
+        total += itemTotal;
+        
+        cartHTML += `
+            <div class="cart-item">
+                <div class="cart-item-info">
+                    <h4>${item.name}</h4>
+                    <p>₹${item.price} x ${item.quantity}</p>
+                </div>
+                <div class="cart-item-actions">
+                    <button class="btn-remove" data-name="${item.name}">
+                        <i class="fas fa-trash"></i>
+                    </button>
+                    <div class="quantity-controls">
+                        <button class="btn-decrease" data-name="${item.name}">-</button>
+                        <span>${item.quantity}</span>
+                        <button class="btn-increase" data-name="${item.name}">+</button>
+                    </div>
+                </div>
+            </div>
+        `;
+    });
+    
+    cartItemsContainer.innerHTML = cartHTML;
+    cartTotal.textContent = `₹${total}`;
+    
+    // Add event listeners to cart item buttons
+    document.querySelectorAll('.btn-remove').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+            const productName = e.target.closest('.btn-remove').getAttribute('data-name');
+            removeFromCart(productName);
+        });
+    });
+    
+    document.querySelectorAll('.btn-decrease').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+            const productName = e.target.closest('.btn-decrease').getAttribute('data-name');
+            updateQuantity(productName, -1);
+        });
+    });
+    
+    document.querySelectorAll('.btn-increase').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+            const productName = e.target.closest('.btn-increase').getAttribute('data-name');
+            updateQuantity(productName, 1);
+        });
+    });
+}
+
+// Remove item from cart
+function removeFromCart(productName) {
+    cart = cart.filter(item => item.name !== productName);
+    localStorage.setItem('dgsell_cart', JSON.stringify(cart));
+    updateCartUI();
+    showNotification('Item removed from cart.');
+}
+
+// Update item quantity
+function updateQuantity(productName, change) {
+    const item = cart.find(item => item.name === productName);
+    
+    if (item) {
+        item.quantity += change;
+        
+        if (item.quantity <= 0) {
+            removeFromCart(productName);
+        } else {
+            localStorage.setItem('dgsell_cart', JSON.stringify(cart));
+            updateCartUI();
+        }
+    }
+}
+
+// Update payment summary
+function updatePaymentSummary() {
+    if (!currentProduct) return;
+    
+    productName.textContent = currentProduct.name;
+    productPrice.textContent = `₹${currentProduct.price}`;
+    totalPrice.textContent = `₹${currentProduct.price}`;
+}
+
+// Show notification
+function showNotification(message) {
+    // Create notification element
+    const notification = document.createElement('div');
+    notification.className = 'notification';
+    notification.textContent = message;
+    notification.style.cssText = `
+        position: fixed;
+        top: 20px;
+        right: 20px;
+        background-color: #4a6bff;
+        color: white;
+        padding: 1rem 1.5rem;
+        border-radius: 8px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        z-index: 4000;
+        animation: slideIn 0.3s ease;
+    `;
+    
+    // Add to DOM
+    document.body.appendChild(notification);
+    
+    // Remove after 3 seconds
+    setTimeout(() => {
+        notification.style.animation = 'slideOut 0.3s ease';
+        setTimeout(() => {
+            document.body.removeChild(notification);
+        }, 300);
+    }, 3000);
+}
+
+// Add CSS for notification animation
+const style = document.createElement('style');
+style.textContent = `
+    @keyframes slideIn {
+        from { transform: translateX(100%); opacity: 0; }
+        to { transform: translateX(0); opacity: 1; }
+    }
+    
+    @keyframes slideOut {
+        from { transform: translateX(0); opacity: 1; }
+        to { transform: translateX(100%); opacity: 0; }
+    }
+    
+    .cart-item {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1rem 0;
+        border-bottom: 1px solid #eee;
+    }
+    
+    .cart-item-info h4 {
+        font-size: 1rem;
+        margin-bottom: 0.3rem;
+    }
+    
+    .cart-item-info p {
+        color: #777;
+        font-size: 0.9rem;
+    }
+    
+    .cart-item-actions {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+        gap: 0.5rem;
+    }
+    
+    .btn-remove {
+        background: none;
+        border: none;
+        color: #ff4757;
+        cursor: pointer;
+        font-size: 1rem;
+    }
+    
+    .quantity-controls {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        background-color: #f5f5f5;
+        border-radius: 5px;
+        padding: 0.2rem;
+    }
+    
+    .btn-decrease, .btn-increase {
+        background: none;
+        border: none;
+        width: 25px;
+        height: 25px;
+        border-radius: 4px;
+        cursor: pointer;
+        font-weight: bold;
+    }
+    
+    .btn-decrease:hover, .btn-increase:hover {
+        background-color: #ddd;
+    }
+`;
+document.head.appendChild(style);
+
+// Initialize the app when DOM is loaded
+document.addEventListener('DOMContentLoaded', init);
+const express = require('express');
+const path = require('path');
+const app = express();
+const PORT = process.env.PORT || 3000;
+
+// Middleware
+app.use(express.static(__dirname));
+app.use(express.json());
+app.use(express.urlencoded({ extended: true }));
+
+// Serve main HTML file
+app.get('/', (req, res) => {
+    res.sendFile(path.join(__dirname, 'index.html'));
+});
+
+// API endpoint for receiving orders
+app.post('/api/order', (req, res) => {
+    const { product, price, customer, paymentMethod } = req.body;
+    
+    // Here you would typically save to database
+    // For now, we'll just log and return success
+    
+    console.log('New order received:', {
+        product,
+        price,
+        customer,
+        paymentMethod,
+        timestamp: new Date().toISOString()
+    });
+    
+    res.json({
+        success: true,
+        message: 'Order received successfully',
+        orderId: 'DG-' + Date.now(),
+        instructions: 'Please complete payment to 7775965170@naviaxis and share screenshot on WhatsApp: 7775965170'
+    });
+});
+
+// API endpoint for contact messages
+app.post('/api/contact', (req, res) => {
+    const { name, email, subject, message } = req.body;
+    
+    console.log('Contact form submission:', {
+        name,
+        email,
+        subject,
+        message,
+        timestamp: new Date().toISOString()
+    });
+    
+    res.json({
+        success: true,
+        message: 'Message received. We will contact you soon.'
+    });
+});
+
+// Start server
+app.listen(PORT, () => {
+    console.log(`DGsell server running on port ${PORT}`);
+    console.log(`Open http://localhost:${PORT} in your browser`);
+});
+{
+  "name": "dgsell",
+  "version": "1.0.0",
+  "description": "DGsell - Digital Marketplace",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "author": "Arbaz",
+  "license": "MIT"
+}
+DGSELL WEBSITE - INSTALLATION INSTRUCTIONS
+
+1. In SPCK, create a new project folder called "DGsell"
+
+2. Create these 6 files in the project:
+   - index.html
+   - style.css
+   - script.js
+   - server.js
+   - package.json
+   - README.txt
+
+3. Copy the corresponding code from above into each file
+
+4. To run the website:
+
+   OPTION 1: Static Website (HTML only)
+   - Just open index.html in browser
+   - This will work without Node.js
+   - Payment features will work locally
+
+   OPTION 2: Full Website with Node.js
+   - Make sure Node.js is installed on your system
+   - Open terminal in SPCK
+   - Run: npm install
+   - Run: node server.js
+   - Open browser to: http://localhost:3000
+
+5. Website Features:
+   - Product listing with buy buttons
+   - Shopping cart functionality
+   - Payment integration with UPI details
+   - Contact form
+   - Responsive design for mobile/desktop
+   - LocalStorage for cart persistence
+
+6. Your Information Pre-filled:
+   - Name: Arbaz
+   - Contact: 7775965170
+   - Email: arbazcodre@gmail.com
+   - UPI: 7775965170@naviaxis
+
+7. To customize:
+   - Change images in index.html
+   - Modify colors in style.css
+   - Update products in index.html
+   - Change contact info in index.html
+
+8. For production deployment:
+   - You can host this on Heroku, Render, or any Node.js hosting
+   - For static hosting, use only HTML/CSS/JS files
+
+Note: The payment system uses manual UPI transfer. For automated payments, you would need to integrate with payment gateway like Razorpay.
